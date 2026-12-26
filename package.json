@@ -1,0 +1,16 @@
+{
+  "name": "metroidvania-builder",
+  "version": "1.0.0",
+  "description": "small app for making sketches of metroidvania maps",
+  "license": "ISC",
+  "author": "Max1d0n",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
+  }
+}
