@@ -1,0 +1,10 @@
+{
+    "code-runner.executorMap": {
+      "javascript": "npm start",
+      "html": "npm start",
+      "css": "npm start"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true
+  }
+  

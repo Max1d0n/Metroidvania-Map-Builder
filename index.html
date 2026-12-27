@@ -2,19 +2,26 @@
 <html>
   <head>
     <meta charset="UTF-8">
-    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    >
-    <meta
-      http-equiv="X-Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    >
-    <title>Hello from Electron renderer!</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+
+    <title>MMB</title>
+
+    <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <h1>Hello from Electron renderer!</h1>
-    <p>👋</p>
+
+    <div id="left-corner-menu" class="corner-menu">
+      <span>Save</span>
+      <span>Load</span>
+    </div>
+
+    <div id="right-corner-menu" class="corner-menu">
+      <span>Options</span>
+      <span>Menu</span>
+    </div>
+    
+    <canvas></canvas>
+
+    <script src="render.js"></script>
   </body>
 </html>
